@@ -7,7 +7,7 @@
 
   Interactive, mobile-first digital invitations for **Weddings, Engagements, Receptions, Birthdays & Anniversaries** — engineered for instant WhatsApp opening, ceremony-level guest privacy, and print-ready HD QR passes.
 
-  [![Live Site](https://img.shields.io/badge/Live_Demo-Visit_Utsav_Studio-d4af37?style=for-the-badge)](https://utsav-studio.aaryankumar9873.workers.dev/)
+  [![Live Site](https://img.shields.io/badge/Live_Demo-Visit_Utsav_Studio-d4af37?style=for-the-badge)](https://utsav-studio.netlify.app/)
   [![Platform](https://img.shields.io/badge/Hosted_on-Cloudflare_Pages-6e1f2f?style=for-the-badge)](#architecture-overview)
   [![License](https://img.shields.io/badge/Source-Proprietary_Private-2b0b14?style=for-the-badge)](LICENSE)
 </div>
@@ -64,7 +64,7 @@ flowchart LR
 ---
 
 ## Contact & Inquiries
-- **Website:** https://utsav-studio.aaryankumar9873.workers.dev/
+- **Website:** https://utsav-studio.netlify.app/
 - **Email:** concierge@utsavstudio.in
 - **WhatsApp:** +91 98100 25025
 - **Instagram:** `@utsav.atelier`
