@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="assets/us-logo-light.png" alt="Utsavra Studio Monogram" width="96" />
+  <img src="assets/us-logo-light.png" alt="Utsvara Studio Monogram" width="96" />
 
-  # Utsavra Studio
+  # Utsvara Studio
 
   **Bespoke Digital Celebration Cinema for Indian Milestones**
 
   Interactive, mobile-first digital invitations for **Weddings, Engagements, Receptions, Birthdays & Anniversaries** — engineered for instant WhatsApp opening, ceremony-level guest privacy, and print-ready HD QR passes.
 
-  [![Live Site](https://img.shields.io/badge/Live_Demo-Visit_Utsavra_Studio-d4af37?style=for-the-badge)](https://utsav-studio.netlify.app/)
+  [![Live Site](https://img.shields.io/badge/Live_Demo-Visit_Utsvara_Studio-d4af37?style=for-the-badge)](https://utsav-studio.netlify.app/)
   [![Platform](https://img.shields.io/badge/Hosted_on-Cloudflare_Pages-6e1f2f?style=for-the-badge)](#architecture-overview)
   [![License](https://img.shields.io/badge/Source-Proprietary_Private-2b0b14?style=for-the-badge)](LICENSE)
 </div>
 
 ---
 
-![Utsavra Studio Royal Atelier Banner](assets/atelier-banner.jpg)
+![Utsvara Studio Royal Atelier Banner](assets/atelier-banner.jpg)
 
 ## Key Product Highlights
 
@@ -30,7 +30,7 @@
 
 ## Live Studio Preview
 
-![Utsavra Studio Live Builder Preview](assets/studio-preview.jpg)
+![Utsvara Studio Live Builder Preview](assets/studio-preview.jpg)
 
 > **Note:** This public repository serves exclusively as a **product showcase & architecture overview**. The production application, bespoke templates, payment verification, and authentication logic are maintained privately.
 
@@ -65,12 +65,12 @@ flowchart LR
 
 ## Contact & Inquiries
 - **Website:** https://utsav-studio.netlify.app/
-- **Email:** concierge@utsavra.studio
+- **Email:** concierge@utsvara.studio
 - **WhatsApp:** +91 98100 25025
-- **Instagram:** `@utsavra.studio`
+- **Instagram:** `@utsvara.studio`
 
 ---
 
 ## License
-© 2026 **Utsavra Studio**. **All Rights Reserved.**  
+© 2026 **Utsvara Studio**. **All Rights Reserved.**  
 See [LICENSE](LICENSE) for details. No permission is granted to copy, fork, redistribute, or reuse source code or assets.
